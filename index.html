@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aditya Gurav | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+}
+
+/* NAVBAR */
+nav{
+    position:sticky;
+    top:0;
+    background:white;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    box-shadow:0 2px 10px rgba(0,0,0,0.05);
+    z-index:1000;
+}
+
+nav h2{
+    color:#1e3a8a;
+}
+
+nav ul{
+    display:flex;
+    gap:20px;
+    list-style:none;
+}
+
+nav a{
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+}
+
+/* HERO */
+.hero{
+    padding:60px 40px;
+    background:white;
+}
+
+.hero h1{
+    font-size:40px;
+    color:#1e3a8a;
+}
+
+.hero h3{
+    margin-top:10px;
+    font-weight:500;
+}
+
+.hero p{
+    margin-top:10px;
+    color:#555;
+}
+
+/* SECTION */
+section{
+    padding:50px 40px;
+}
+
+h2{
+    margin-bottom:20px;
+    color:#1e3a8a;
+}
+
+/* CARDS */
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:15px;
+}
+
+/* SKILLS */
+.skill{
+    background:#e0e7ff;
+    padding:10px;
+    text-align:center;
+    border-radius:8px;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#1e3a8a;
+    color:white;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    nav{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .hero h1{
+        font-size:28px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h2>Aditya Gurav</h2>
+    <ul>
+        <li><a href="#summary">Summary</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#internship">Internship</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#education">Education</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Aditya Gurav</h1>
+    <h3>Associate, ML Data Operations</h3>
+    <p>Mahad, India | +91-9172531782 | adigurav28@gmail.com</p>
+</div>
+
+<!-- PROFILE SUMMARY -->
+<section id="summary">
+    <h2>Profile Summary</h2>
+    <div class="card">
+        <p>
+        IT Graduate with experience as an Associate in ML Data Operations at Amazon, specializing in large dataset
+        management, machine learning-driven data inconsistency detection, and data quality compliance. Proficient in
+        system output analysis, error troubleshooting, and cross-functional collaboration to resolve data and UI issues
+        within SLAs. Certified in Python, Google Cloud Platform, IBM Cloud Satellite, and geoprocessing with Python.
+        Developed web projects, including Java full stack certification and responsive UI clones using HTML and CSS.
+        Strong analytical skills, attention to detail, and a proactive learner seeking roles in technical field to advance
+        expertise.
+        </p>
+    </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+    <h2>Experience</h2>
+    <div class="card">
+        <h3>Amazon Development Centre (May 2025 – Oct 2025)</h3>
+        <ul>
+            <li>Reviewed, validated, and corrected large datasets supporting internal machine learning systems to ensure accuracy and quality standards.</li>
+            <li>Identified data inconsistencies and task-level errors, reproduced issues, and documented findings for escalation to technical teams.</li>
+            <li>Analyzed system outputs and logs to detect anomalies and support workflow reliability.</li>
+            <li>Collaborated with cross-functional teams to resolve UI- and data-related issues within defined SLAs.</li>
+            <li>Maintained detailed documentation for issue tracking, audits, and knowledge sharing, contributing to continuous process improvement.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- INTERNSHIP -->
+<section id="internship">
+    <h2>Internship</h2>
+    <div class="card">
+        <h3>Oasis Infobyte – Web Development & Designing Intern</h3>
+        <ul>
+            <li>Developed and optimized responsive web pages using HTML, CSS, and JavaScript.</li>
+            <li>Assisted in improving UI/UX design for better usability and navigation.</li>
+            <li>Troubleshot and debugged front-end issues to ensure smooth functionality.</li>
+            <li>Collaborated with the team on project workflows and maintained documentation.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="grid">
+        <div class="skill">Java</div>
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">Windows</div>
+        <div class="skill">OOP</div>
+        <div class="skill">Canvas Power Pages</div>
+        <div class="skill">C#</div>
+        <div class="skill">Analysis</div>
+    </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+    <h2>Certifications</h2>
+    <div class="card">
+        <ul>
+            <li>Programming for Everybody (Getting Started with Python)</li>
+            <li>Google Cloud Platform Fundamentals: Core Infrastructure</li>
+            <li>Geoprocessing Using Python</li>
+            <li>IBM Cloud Satellite Essentials</li>
+            <li>Java Full Stack Certification</li>
+        </ul>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+    <h2>Education</h2>
+    <div class="card">
+        <p>Bachelor of Technology / Bachelor of Engineering (B.Tech/B.E.) | Information Technology</p>
+        <p>Pune University</p>
+        <p>Grade: 8.29/10</p>
+    </div>
+</section>
+
+<!-- ADDITIONAL -->
+<section>
+    <h2>Additional Information</h2>
+    <div class="card">
+        <p>Languages: English, Hindi, Marathi</p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Aditya Gurav</p>
+</footer>
+
+</body>
+</html>
